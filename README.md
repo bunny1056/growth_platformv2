@@ -2,6 +2,10 @@
 
 A full-stack CRM platform designed to help micro-entrepreneurs manage customers, referrals, marketing, and their digital presence from a single platform.
 
+## Design
+
+UI design (Figma): [Micro-Entrepreneur Growth App](https://www.figma.com/design/oKVuDUQ1ePbwev4Exdjvy3/Micro-Entrepreneur-Growth-App)
+
 ## Features
 
 * Full-stack CRM built with **React, FastAPI, and SQLAlchemy**
